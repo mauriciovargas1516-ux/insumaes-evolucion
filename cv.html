@@ -1,109 +1,100 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>CV — MAURICIO VARGAS ORTEGA</title>
-<style>
-:root{--bg:#0b0e14;--ink:#16181d;--mut:#4b5563;--red:#C00D17;--bdr:#d8dde6}
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CV — MAURICIO VARGAS ORTEGA</title><style>
+:root{--bg:#0d1016;--ink:#14171d;--mut:#4b5563;--red:#B50E17;--bdr:#dcdfe6;--soft:#f8f9fb}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);padding:0 14px 40px}
+body{font-family:'Segoe UI',system-ui,-apple-system,sans-serif;background:var(--bg);color:var(--ink);padding:0 14px 44px}
 
-/* Barra superior interactiva (solo pantalla, invisible al imprimir) */
-.topbar{position:sticky;top:0;z-index:50;max-width:860px;margin:0 auto 18px;padding:10px 16px;background:rgba(15,19,28,.95);backdrop-filter:blur(8px);border:1px solid #262e40;border-top:0;border-radius:0 0 12px 12px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;color:#e2e8f0}
-.tb-l{font-size:12px;display:flex;align-items:center;gap:8px}
-.dot{width:9px;height:9px;border-radius:50%;background:#22c55e;box-shadow:0 0 8px #22c55e}
-.tb-r{display:flex;gap:7px;flex-wrap:wrap}
-.btn{border:1px solid #334155;background:#1e2433;color:#f8fafc;padding:6px 12px;border-radius:7px;font-size:12px;font-weight:700;cursor:pointer;text-decoration:none;transition:.2s}
-.btn:hover{border-color:#94a3b8}
-.btn-red{background:linear-gradient(135deg,#d6101b,#9b0912);border-color:#ffd733;color:#fff}
-.btn-red:hover{filter:brightness(1.08)}
+.topbar{position:sticky;top:0;z-index:50;max-width:860px;margin:0 auto 18px;padding:10px 16px;background:rgba(16,20,28,.96);backdrop-filter:blur(8px);border:1px solid #252c3b;border-top:0;border-radius:0 0 10px 10px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;color:#d1d5db}
+.tb-l{font-size:11.5px;display:flex;align-items:center;gap:8px;letter-spacing:.2px}
+.dot{width:8px;height:8px;border-radius:50%;background:#22c55e}
+.tb-r{display:flex;gap:7px;flex-wrap:wrap;align-items:center}
+.btn{border:1px solid #334155;background:#1a202c;color:#f3f4f6;padding:6px 11px;border-radius:6px;font-size:11.5px;font-weight:600;cursor:pointer;text-decoration:none;transition:.18s}
+.btn:hover{border-color:#94a3b8;color:#fff}
+.btn-on{border-color:#d4af37;color:#fde68a;background:#252014}
+.btn-red{background:var(--red);border-color:var(--red);color:#fff;font-weight:700}
+.btn-red:hover{background:#960b12}
 
-/* Hoja Ejecutiva (Carta / A4) */
-.page{max-width:860px;margin:0 auto;background:#fff;border-top:5px solid var(--red);border-radius:4px;box-shadow:0 22px 60px rgba(0,0,0,.55);padding:34px 42px}
-.head{text-align:center;padding-bottom:12px;border-bottom:1.5px solid var(--ink);margin-bottom:12px}
-.head h1{font-family:Georgia,'Times New Roman',serif;font-size:26px;letter-spacing:1.2px;color:var(--ink);margin-bottom:4px}
-.head .tit{font-size:12.5px;font-weight:700;color:var(--red);margin-bottom:6px;letter-spacing:.3px}
-.head .contact{font-size:11.5px;color:#334155;line-height:1.5}
-.head .contact a{color:#1e293b;text-decoration:none;font-weight:600}
+.page{max-width:860px;margin:0 auto 22px;background:#fff;border-top:4px solid var(--red);border-radius:3px;box-shadow:0 20px 55px rgba(0,0,0,.5);padding:32px 42px}
+.head{text-align:center;padding-bottom:11px;border-bottom:1.5px solid var(--ink);margin-bottom:11px}
+.head h1{font-family:Georgia,'Times New Roman',serif;font-size:25px;letter-spacing:1.3px;color:var(--ink);margin-bottom:4px}
+.head .tit{font-size:12px;font-weight:700;color:var(--red);margin-bottom:5px;letter-spacing:.3px;text-transform:uppercase}
+.head .contact{font-size:11.3px;color:#374151;line-height:1.5}
+.head .contact a{color:#111827;text-decoration:none;font-weight:600}
 .head .contact a:hover{color:var(--red);text-decoration:underline}
-.sep{color:#94a3b8;margin:0 4px}
+.sep{color:#9ca3af;margin:0 5px}
 
-.summary{font-size:12.5px;line-height:1.5;color:#27272a;text-align:justify;margin-bottom:12px}
+.summary{font-size:12.2px;line-height:1.5;color:#1f2937;text-align:justify;margin-bottom:12px}
 
-/* Cinta de telemetria viva */
-.live-bar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;background:#f8fafc;border:1px solid var(--bdr);border-left:3.5px solid var(--red);border-radius:6px;padding:7px 12px;margin-bottom:14px;font-size:11px;color:#334155}
-.live-bar b{color:var(--ink)}
+/* Cinta KPI ejecutiva: 4 columnas simetricas, 0 emojis */
+.kpi-strip{display:grid;grid-template-columns:repeat(4,1fr);border:1px solid var(--bdr);border-left:3.5px solid var(--red);border-radius:4px;background:var(--soft);margin-bottom:13px;overflow:hidden}
+.kpi-cell{padding:7px 10px;border-right:1px solid var(--bdr)}
+.kpi-cell:last-child{border-right:0}
+.kpi-cell small{display:block;font-size:9.5px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;color:#6b7280;margin-bottom:2px}
+.kpi-cell b{display:block;font-size:12.2px;color:var(--ink)}
 
-h2{font-size:12px;font-weight:800;letter-spacing:1px;text-transform:uppercase;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:3px;margin:13px 0 8px}
-.habs{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px;font-size:12px;line-height:1.42}
+h2{font-size:11.5px;font-weight:800;letter-spacing:1.1px;text-transform:uppercase;color:var(--ink);border-bottom:1.5px solid var(--ink);padding-bottom:3px;margin:12px 0 7px}
+.habs{display:grid;grid-template-columns:1fr 1fr;gap:5px 18px;font-size:11.8px;line-height:1.42}
 .hab b{color:var(--ink)}
 
-.item{margin-bottom:10px}
-.item-hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:13px}
-.item-hd span{font-size:11.5px;font-weight:700;color:#475569;white-space:nowrap}
-.item-sub{font-size:12px;font-style:italic;color:var(--mut);margin:1px 0 4px}
-ul{padding-left:17px;font-size:12px;line-height:1.45;color:#1f2937}
-li{margin-bottom:3px}
-.ref{font-size:11.5px;color:#475569;margin-top:4px}
-.foot{margin-top:12px;padding-top:7px;border-top:1px solid #e5e7eb;display:flex;justify-content:space-between;font-size:10.5px;color:#64748b}
+.item{margin-bottom:9px}
+.item-hd{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:12.8px}
+.item-hd span{font-size:11.3px;font-weight:700;color:#4b5563;white-space:nowrap}
+.item-sub{font-size:11.8px;font-style:italic;color:var(--mut);margin:1px 0 4px}
+ul{padding-left:16px;font-size:11.8px;line-height:1.44;color:#1f2937}
+li{margin-bottom:2.5px}
+.ref{font-size:11.3px;color:#4b5563;margin-top:3px}
+.cert-pill{display:inline-block;margin-left:6px;padding:1px 7px;border:1px solid #cbd5e1;border-radius:4px;background:#f8fafc;color:var(--red);font-size:10.5px;font-weight:700;cursor:pointer;vertical-align:middle}
+.cert-pill:hover{background:#fef2f2;border-color:var(--red)}
+
+.foot{margin-top:11px;padding-top:7px;border-top:1px solid #e5e7eb;display:flex;justify-content:space-between;font-size:10.3px;color:#6b7280}
 .foot a{color:var(--red);font-weight:700;text-decoration:none}
 
-@media(max-width:680px){.page{padding:22px 18px}.habs{grid-template-columns:1fr}.item-hd{flex-direction:column}}
+/* Anexo Hoja 2 (Certificado Oficial ULagos) */
+.page-cert{text-align:center;padding:24px 30px}
+.page-cert .cert-hdr{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--bdr);padding-bottom:8px;margin-bottom:14px;font-size:11px;color:#4b5563;text-transform:uppercase;letter-spacing:.6px}
+.page-cert img{max-width:100%;max-height:940px;border:1px solid #e5e7eb;box-shadow:0 4px 16px rgba(0,0,0,.08)}
+body.no-cert-page .page-cert{display:none!important}
+
+/* Modal Certificado */
+.modal{display:none;position:fixed;inset:0;z-index:100;background:rgba(8,10,15,.82);backdrop-filter:blur(4px);align-items:center;justify-content:center;padding:18px}
+.modal.open{display:flex}
+.modal-box{background:#fff;color:var(--ink);max-width:740px;width:100%;max-height:92vh;overflow:auto;border-radius:8px;border-top:4px solid var(--red);box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.modal-hd{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:1px solid var(--bdr);background:#f9fafb}
+.modal-hd b{font-size:13px;letter-spacing:.3px}
+.modal-close{border:1px solid #d1d5db;background:#fff;color:#111;padding:4px 10px;border-radius:5px;font-size:12px;font-weight:700;cursor:pointer}
+.modal-body{padding:20px 24px;text-align:center}
+.modal-body img{max-width:100%;border:1px solid #e5e7eb}
+.cert-card{text-align:left;border:1px solid var(--bdr);border-radius:6px;padding:18px 20px;background:#fafafa}
+.cert-card h3{font-family:Georgia,serif;font-size:17px;margin-bottom:4px;color:var(--ink)}
+.cert-card .sub{font-size:12px;color:var(--red);font-weight:700;margin-bottom:12px}
+.cert-tbl{width:100%;border-collapse:collapse;font-size:12.5px}
+.cert-tbl td{padding:6px 4px;border-bottom:1px solid #e5e7eb}
+.cert-tbl td:first-child{font-weight:700;color:#4b5563;width:44%}
+.cert-note{margin-top:12px;font-size:11.5px;color:#6b7280;line-height:1.45}
+
+@media(max-width:700px){.page{padding:22px 18px}.kpi-strip{grid-template-columns:1fr 1fr}.kpi-cell{border-bottom:1px solid var(--bdr)}.habs{grid-template-columns:1fr}.item-hd{flex-direction:column}}
 
 @page{size:letter;margin:10mm 12mm}
 @media print{
   body{background:#fff;padding:0}
-  .topbar{display:none!important}
-  .page{box-shadow:none;border-top:3px solid var(--red);border-radius:0;padding:0;max-width:100%}
-  .live-bar{background:#fafafa;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .topbar,.cert-pill,.modal{display:none!important}
+  .page{box-shadow:none;border-top:3px solid var(--red);border-radius:0;padding:0;margin:0;max-width:100%}
+  .page-cert{page-break-before:always;border-top:0;padding:0}
+  .page-cert .cert-hdr{display:none!important}
+  .page-cert img{border:0;box-shadow:none;max-height:255mm}
+  .kpi-strip{background:#f8f9fb;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   a{color:#111!important;text-decoration:none}
 }
-</style>
-</head>
-<body>
-<div class="topbar">
-  <div class="tb-l"><span class="dot"></span><b>CV VIVO · GENERADO DESDE GCP VM</b> · Actualizado 29-11-2026 19:42</div>
-  <div class="tb-r">
-    <a class="btn" href="https://mauriciovargas1516-ux.github.io/insumaes-evolucion/" target="_blank">🕰️ Máquina del Tiempo</a>
-    <a class="btn" href="https://www.linkedin.com/in/mauricio-vargas-ortega" target="_blank">💼 LinkedIn</a>
-    <a class="btn" href="https://github.com/mauriciovargas1516-ux" target="_blank">🐙 GitHub</a>
-    <button class="btn btn-red" onclick="window.print()">📄 Descargar PDF (1 Hoja)</button>
-  </div>
-</div>
-
-<main class="page">
-  <header class="head">
-    <h1>MAURICIO VARGAS ORTEGA</h1>
-    <div class="tit">Ingeniería Comercial (Último Año) · Perfil FinOps, Python &amp; Automatización Cloud</div>
-    <div class="contact"><span>Osorno, Chile</span> <span class="sep">·</span> <a href="mailto:mauriciovargas@gmail.com">mauriciovargas@gmail.com</a> <span class="sep">·</span> <a href="https://www.linkedin.com/in/mauricio-vargas-ortega" target="_blank">linkedin.com/in/mauricio-vargas-ortega</a> <span class="sep">·</span> <a href="https://github.com/mauriciovargas1516-ux" target="_blank">github.com/mauriciovargas1516-ux</a></div>
-  </header>
-
-  <p class="summary">Estudiante de último año de Ingeniería Comercial con perfil FinOps. Especialista en fusionar finanzas corporativas con programación en Python para automatizar procesos operativos, integrar APIs y modelar escenarios de riesgo financiero. Orientado a la toma de decisiones data-driven y la optimización tecnológica de negocios.</p>
-
-  <div class="live-bar">
-    <span>⚡ <b>Producción GCP 24/7:</b> 1.726 SKUs Woo + 782 MeLi</span>
-    <span>🧩 <b>Estándar Web:</b> 1.513 fichas (87,7%)</span>
-    <span>🔗 <b>Cruces ISO:</b> 977</span>
-    <span>🗄️ <b>Bóveda B2B:</b> 2.248 cotizaciones SQL</span>
-  </div>
-
-  <h2>Habilidades Clave</h2>
-  <div class="habs"><div class="hab"><b>Desarrollo &amp; Cloud:</b> Python (Pandas, NumPy), Google Cloud Platform (Linux VM 24/7), SQLite, APIs REST, Git/GitHub.</div><div class="hab"><b>Finanzas Avanzadas:</b> Modelación Estocástica (Monte Carlo), Evaluación de Proyectos (VAN, TIR, CAE), Control FinOps.</div><div class="hab"><b>Datos &amp; E-Commerce:</b> Power BI, Excel Avanzado, WooCommerce API, Mercado Libre API, HTML/CSS Industrial.</div><div class="hab"><b>Idiomas:</b> Español (Nativo) · Inglés (Nivel Intermedio).</div></div>
-
-  <h2>Experiencia Profesional</h2>
-  <div class="item"><div class="item-hd"><b>Vendedor Técnico y Desarrollador de Automatización</b><span>Febrero 2026 – Actualidad</span></div><div class="item-sub">Insumaes, Osorno</div><ul><li>Diseño y despliegue en Google Cloud (Linux VM) de un ecosistema autónomo en Python que sincroniza inventario y precios cada 3 segundos entre Dropbox, WooCommerce (1.726 productos) y Mercado Libre (782 ítems), logrando una operación 21,2× más rápida (95,3% de ahorro en tiempo).</li><li>Implementación de escudo anti-rebote en SQLite 24/7, auditorías automáticas de precios, reportes diarios y bóveda SQL con 2.248 cotizaciones B2B indexadas.</li><li>Estandarización masiva y venta cruzada técnica sobre 1.513 fichas (87,7% del catálogo): 977 cruces ISO/Fresado validados, 12 bloques CSS CNC y arquitectura de respaldos JSON con reversión Ctrl+Z.</li><li>Gestión de ventas técnicas, atención a maestranzas y asesoría comercial B2B.</li></ul><div class="ref"><b>Referencia comercial:</b> Disponible a solicitud.</div></div><div class="item"><div class="item-hd"><b>Ayudante de Microeconomía</b><span>Octubre 2022 – Julio 2024</span></div><div class="item-sub">Universidad de Los Lagos, Osorno</div><ul><li>Impartición de clases prácticas y preparación de material de estudio para estudiantes de Ingeniería Comercial.</li><li>Desempeño certificado con nota 7,0 en Evaluación de Desempeño y 6,8 en Evaluación Docente de los estudiantes (Certificado N°016, Decreto Universitario N°1111/2024).</li></ul></div><div class="item"><div class="item-hd"><b>Encargado de Mantenimiento Página Web y Ventas</b><span>Diciembre 2023 – Marzo 2024</span></div><div class="item-sub">Insumaes, Osorno</div><ul><li>Actualización de precios, carga de catálogo, revisión de stock y verificación visual de productos publicados en WooCommerce.</li></ul></div><div class="item"><div class="item-hd"><b>Ayudante de Macroeconomía</b><span>Septiembre 2023 – Diciembre 2023</span></div><div class="item-sub">Universidad de Los Lagos, Osorno</div><ul><li>Dictado de sesiones de ayudantía y elaboración de guías de ejercicios aplicadas a la asignatura.</li></ul></div>
-
-  <h2>Proyectos &amp; Portafolio Interactivo</h2>
-  <ul><li>Máquina del Tiempo V3 (insumaes.cl): Simulador interactivo Antes vs. Después alimentado desde respaldos reales de producción.</li><li>Panel de Control Omnicanal en Terminal: Central de 32 módulos con radar en vivo de APIs, auditoría estética y despliegue automático a GitHub Pages.</li></ul>
-
-  <h2>Formación Académica</h2>
-  <div class="item" style="margin-bottom:0"><div class="item-hd"><b>Ingeniería Comercial</b><span>Marzo 2021 – Actualidad</span></div><div class="item-sub">Universidad de Los Lagos, Osorno</div></div>
-
-  <footer class="foot">
-    <span>Portafolio interactivo en vivo: <a href="https://mauriciovargas1516-ux.github.io/insumaes-evolucion/" target="_blank">https://mauriciovargas1516-ux.github.io/insumaes-evolucion/</a></span>
-    <span>Generado desde infraestructura Python/GCP · 29-11-2026</span>
-  </footer>
-</main>
-</body>
-</html>
+</style></head><body><div class="topbar"><div class="tb-l"><span class="dot"></span><b>CV VIVO · INFRAESTRUCTURA GCP</b> &middot; 29-11-2026 19:47</div><div class="tb-r"><a class="btn" href="https://mauriciovargas1516-ux.github.io/insumaes-evolucion/" target="_blank">Portafolio Live ↗</a><a class="btn" href="https://www.linkedin.com/in/mauricio-vargas-ortega" target="_blank">LinkedIn</a><a class="btn" href="https://github.com/mauriciovargas1516-ux" target="_blank">GitHub</a><button type="button" class="btn" onclick="openCert()">Certificado ULagos</button><button type="button" class="btn btn-red" onclick="window.print()">Exportar PDF</button></div></div><main class="page"><header class="head"><h1>MAURICIO VARGAS ORTEGA</h1><div class="tit">Ingeniería Comercial (Último Año) · Perfil FinOps, Python &amp; Automatización Cloud</div><div class="contact"><span>Osorno, Chile</span> <span class="sep">&middot;</span> <a href="mailto:mauriciovargas@gmail.com">mauriciovargas@gmail.com</a> <span class="sep">&middot;</span> <a href="https://www.linkedin.com/in/mauricio-vargas-ortega" target="_blank">linkedin.com/in/mauricio-vargas-ortega</a> <span class="sep">&middot;</span> <a href="https://github.com/mauriciovargas1516-ux" target="_blank">github.com/mauriciovargas1516-ux</a></div></header><p class="summary">Estudiante de último año de Ingeniería Comercial con perfil FinOps. Especialista en fusionar finanzas corporativas con programación en Python para automatizar procesos operativos, integrar APIs y modelar escenarios de riesgo financiero. Orientado a la toma de decisiones data-driven y la optimización tecnológica de negocios.</p><div class="kpi-strip"><div class="kpi-cell"><small>Producción GCP 24/7</small><b>1.726 Woo &middot; 782 MeLi</b></div><div class="kpi-cell"><small>Estándar Web Pro</small><b>1.513 fichas (87,7%)</b></div><div class="kpi-cell"><small>Venta Cruzada ISO</small><b>977 cruces activos</b></div><div class="kpi-cell"><small>Bóveda B2B SQL</small><b>2.248 cotizaciones</b></div></div><h2>Habilidades Clave</h2><div class="habs"><div class="hab"><b>Desarrollo &amp; Cloud:</b> Python (Pandas, NumPy), Google Cloud Platform (Linux VM 24/7), SQLite, APIs REST, Git/GitHub.</div><div class="hab"><b>Finanzas Avanzadas:</b> Modelación Estocástica (Monte Carlo), Evaluación de Proyectos (VAN, TIR, CAE), Control FinOps.</div><div class="hab"><b>Datos &amp; E-Commerce:</b> Power BI, Excel Avanzado, WooCommerce API, Mercado Libre API, HTML/CSS Industrial.</div><div class="hab"><b>Idiomas:</b> Español (Nativo) · Inglés (Nivel Intermedio).</div></div><h2>Experiencia Profesional</h2><div class="item"><div class="item-hd"><b>Vendedor Técnico y Desarrollador de Automatización</b><span>Febrero 2026 – Actualidad</span></div><div class="item-sub">Insumaes, Osorno</div><ul><li>Diseño y despliegue en Google Cloud (Linux VM) de un ecosistema autónomo en Python que sincroniza inventario y precios cada 3 segundos entre Dropbox, WooCommerce (1.726 productos) y Mercado Libre (782 ítems), logrando una operación 21,2× más rápida (95,3% de ahorro en tiempo).</li><li>Implementación de escudo anti-rebote en SQLite 24/7, auditorías automáticas de precios, reportes diarios y bóveda SQL con 2.248 cotizaciones B2B indexadas.</li><li>Estandarización masiva y venta cruzada técnica sobre 1.513 fichas (87,7% del catálogo): 977 cruces ISO/Fresado validados, 12 bloques CSS CNC y arquitectura de respaldos JSON con reversión Ctrl+Z.</li><li>Gestión de ventas técnicas, atención a maestranzas y asesoría comercial B2B.</li></ul><div class="ref"><b>Referencia comercial:</b> Disponible a solicitud.</div></div><div class="item"><div class="item-hd"><b>Ayudante de Microeconomía</b><span>Octubre 2022 – Julio 2024</span></div><div class="item-sub">Universidad de Los Lagos, Osorno</div><ul><li>Impartición de clases prácticas y preparación de material de estudio para estudiantes de Ingeniería Comercial.</li><li>Desempeño certificado con nota 7,0 en Evaluación de Desempeño y 6,8 en Evaluación Docente de los estudiantes (Certificado N°016, Decreto Universitario N°1111/2024).<button type="button" class="cert-pill" onclick="openCert()">Ver Certificado N°016</button></li></ul></div><div class="item"><div class="item-hd"><b>Encargado de Mantenimiento Página Web y Ventas</b><span>Diciembre 2023 – Marzo 2024</span></div><div class="item-sub">Insumaes, Osorno</div><ul><li>Actualización de precios, carga de catálogo, revisión de stock y verificación visual de productos publicados en WooCommerce.</li></ul></div><div class="item"><div class="item-hd"><b>Ayudante de Macroeconomía</b><span>Septiembre 2023 – Diciembre 2023</span></div><div class="item-sub">Universidad de Los Lagos, Osorno</div><ul><li>Dictado de sesiones de ayudantía y elaboración de guías de ejercicios aplicadas a la asignatura.</li></ul></div><h2>Proyectos y Portafolio Interactivo</h2><ul><li>Máquina del Tiempo V3 (insumaes.cl): Simulador interactivo Antes vs. Después alimentado desde respaldos reales de producción.</li><li>Panel de Control Omnicanal en Terminal: Central de 32 módulos con radar en vivo de APIs, auditoría estética y despliegue automático a GitHub Pages.</li></ul><h2>Formación Académica</h2><div class="item" style="margin-bottom:0"><div class="item-hd"><b>Ingeniería Comercial</b><span>Marzo 2021 – Actualidad</span></div><div class="item-sub">Universidad de Los Lagos, Osorno</div></div><footer class="foot"><span>Demostración interactiva: <a href="https://mauriciovargas1516-ux.github.io/insumaes-evolucion/" target="_blank">https://mauriciovargas1516-ux.github.io/insumaes-evolucion/</a></span><span>Actualizado desde infraestructura Python/GCP &middot; 29-11-2026</span></footer></main><div id="cert-modal" class="modal" onclick="if(event.target===this)closeCert()"><div class="modal-box"><div class="modal-hd"><b>Acreditación Académica — Universidad de Los Lagos (Certificado N°016)</b><button type="button" class="modal-close" onclick="closeCert()">Cerrar</button></div><div class="modal-body"><div class="cert-card"><h3>Certificado Oficial N°016 — Ayudantía Académica</h3><div class="sub">Universidad de Los Lagos · Dirección de Docencia y Pregrado (Osorno, enero 2025)</div><table class="cert-tbl"><tr><td>Titular</td><td>Mauricio Alejandro Vargas Ortega</td></tr><tr><td>Carrera / Asignatura</td><td>Ingeniería Comercial · Microeconomía (1er Semestre 2024)</td></tr><tr><td>Profesor Responsable</td><td>Claudio Mancilla</td></tr><tr><td>Resolución Oficial</td><td>Decreto Universitario N°1111/2024 (Ayudantía Pagada)</td></tr><tr><td>Evaluación de Desempeño</td><td><b>7,0</b> (Escala 1,0 a 7,0)</td></tr><tr><td>Evaluación Docente Estudiantes</td><td><b>6,8</b> (Escala 1,0 a 7,0)</td></tr><tr><td>Autoridad Firmante</td><td>Alberto Mancilla Carrillo — Director de Docencia y Pregrado</td></tr></table><p class="cert-note">Por resguardo de privacidad, la cédula de identidad y el documento timbrado completo se omiten en la versión web pública y se adjuntan en envíos directos.</p></div></div></div></div><script>
+function openCert(){ document.getElementById('cert-modal').classList.add('open'); }
+function closeCert(){ document.getElementById('cert-modal').classList.remove('open'); }
+function toggleCertPage(){
+  document.body.classList.toggle('no-cert-page');
+  const b = document.getElementById('btn-h2');
+  const on = !document.body.classList.contains('no-cert-page');
+  if(b){
+    b.textContent = on ? 'Anexo Hoja 2: Activado' : 'Anexo Hoja 2: Oculto';
+    b.classList.toggle('btn-on', on);
+  }
+}
+document.addEventListener('keydown', e => { if(e.key === 'Escape') closeCert(); });
+</script></body></html>
